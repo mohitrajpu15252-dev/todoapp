@@ -1,0 +1,219 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #F5F4ED;
+    color: #344C3D;
+}
+
+.container {
+    max-width: 650px;
+    margin: 60px auto;
+    padding: 20px;
+}
+
+/* Header */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 60px;
+}
+
+header h2 {
+    font-size: 28px;
+}
+
+header span {
+    background: #E2E9DF;
+    padding: 9px 16px;
+    border-radius: 20px;
+    font-size: 13px;
+}
+
+/* Hero */
+
+.hero {
+    margin-bottom: 35px;
+}
+
+.hero h1 {
+    font-size: 38px;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    color: #879184;
+    font-size: 15px;
+}
+
+/* Todo Box */
+
+.todo-box {
+    background: #FFFFFF;
+    padding: 28px;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.04);
+}
+
+.todo-box h2 {
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+/* Input */
+
+.input-box {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+.input-box input {
+    flex: 1;
+    padding: 14px;
+    border: 1px solid #E5E8E0;
+    border-radius: 8px;
+    outline: none;
+    font-size: 15px;
+}
+
+.input-box input:focus {
+    border-color: #66836D;
+}
+
+.input-box button {
+    width: 48px;
+    border: none;
+    background: #66836D;
+    color: white;
+    border-radius: 8px;
+    font-size: 25px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.input-box button:hover {
+    background: #4D6954;
+}
+
+/* Task Header */
+
+.task-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.task-header h3 {
+    font-size: 16px;
+}
+
+.task-header span {
+    color: #879184;
+    font-size: 13px;
+}
+
+/* Task List */
+
+#taskList {
+    list-style: none;
+}
+
+.task {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 15px 5px;
+    border-bottom: 1px solid #F0F0EA;
+    animation: fadeIn 0.3s ease;
+}
+
+.task input {
+    accent-color: #66836D;
+    width: 17px;
+    height: 17px;
+    cursor: pointer;
+}
+
+.task span {
+    flex: 1;
+    font-size: 15px;
+}
+
+.task.completed span {
+    text-decoration: line-through;
+    color: #A0A69D;
+}
+
+.delete-btn {
+    background: transparent;
+    border: none;
+    color: #A47770;
+    font-size: 17px;
+    cursor: pointer;
+    padding: 5px;
+}
+
+.delete-btn:hover {
+    color: #C0392B;
+}
+
+/* Empty Message */
+
+.empty {
+    text-align: center;
+    color: #A0A69D;
+    padding: 25px 0;
+    font-size: 14px;
+}
+
+/* Footer */
+
+footer {
+    text-align: center;
+    margin-top: 30px;
+    color: #899187;
+    font-size: 13px;
+}
+
+/* Animations */
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(8px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsive */
+
+@media (max-width: 600px) {
+    .container {
+        margin: 25px auto;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .todo-box {
+        padding: 20px;
+    }
+
+    header {
+        margin-bottom: 45px;
+    }
+}
